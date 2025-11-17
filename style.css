@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap');
+
+body {
+    font-family: "Vazirmatn", sans-serif;
+    margin: 0;
+    background: #fff7f0;
+    color: #333;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.header {
+    background: #ff6600;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.nav a {
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffe6cc;
+    padding: 60px 50px;
+}
+
+.hero__content h1 { font-size: 36px; color: #ff6600; }
+.hero__content p { margin: 15px 0; font-size: 18px; }
+.btn {
+    background: #ff6600;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.about, .services, .portfolio, .pricing, .contact {
+    padding: 50px;
+    background: #fff3e6;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.services__grid, .portfolio__grid, .pricing__grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card, .portfolio-item, .plan {
+    background: #fff0e0;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1 1 calc(20% - 20px);
+    text-align: center;
+}
+
+.service-card img, .portfolio-item img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.plan {
+    background: #ffd9b3;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #ff6600;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .hero { flex-direction: column; text-align: center; }
+    .services__grid, .portfolio__grid, .pricing__grid { flex-direction: column; }
+}
